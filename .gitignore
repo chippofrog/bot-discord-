@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment / secret
+.env
+config_local.py
+
+# OS junk
+.DS_Store
+
+# Logs
+*.log
